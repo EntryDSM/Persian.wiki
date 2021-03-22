@@ -1,1 +1,1 @@
-# Footer
+ⓒ 2020 Entry
